@@ -43,7 +43,7 @@ export const committeeMembers: CommitteeMember[] = [
   {
     name: "Kenolee",
     role: "Assistant Secretary",
-    department: "Engineering",
+    department: "Mechatronics Engineering",
     image: "/ExoCom/kenolee.jpeg",
     linkedin: "https://www.linkedin.com/in/kenolee-wickramasuriya-b5a622387/",
     email: "kenoleew@gmail.com",
@@ -91,7 +91,7 @@ export const committeeMembers: CommitteeMember[] = [
   {
     name: "Tatiana",
     role: "Head of Programme Management",
-    department: "Engineering",
+    department: "Mechatronics Engineering",
     image: "/ExoCom/tatiana.jpeg",
     linkedin: "https://www.linkedin.com/in/tatiana-armstrong-3b1285371/",
     email: "tatiana05.armstrong@gmail.com",
