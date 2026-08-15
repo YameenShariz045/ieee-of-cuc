@@ -41,7 +41,7 @@ export const committeeMembers: CommitteeMember[] = [
     email: "a.rashmitha.fernando123@gmail.com",
   },
   {
-    name: "Kenolee",
+    name: "Kenolee Wickramasuriya",
     role: "Assistant Secretary",
     department: "Mechatronics Engineering",
     image: "/ExoCom/kenolee.jpeg",
@@ -49,7 +49,7 @@ export const committeeMembers: CommitteeMember[] = [
     email: "kenoleew@gmail.com",
   },
   {
-    name: "Adithya",
+    name: "Adithya Kulasekaram",
     role: "Assistant Treasurer",
     department: "Mechatronics Engineering",
     image: "/ExoCom/adi.jpeg",
@@ -65,7 +65,7 @@ export const committeeMembers: CommitteeMember[] = [
     email: "yameenshariz2006@gmail.com",
   },
   {
-    name: "Hashin",
+    name: "Hashin Gayasha",
     role: "Editor",
     department: "Mechatronics Engineering",
     image: "/ExoCom/hashin.jpeg",
@@ -73,7 +73,7 @@ export const committeeMembers: CommitteeMember[] = [
     email: "hashingayasha.tc@gmail.com",
   },
   {
-    name: "Mithil",
+    name: "Mithil Rajapakse",
     role: "Head of Public Relations",
     department: "Electrical and Electronic Engineering",
     image: "/ExoCom/mithil.jpeg",
@@ -81,7 +81,7 @@ export const committeeMembers: CommitteeMember[] = [
     email: "mithilyr.ieee@gmail.com",
   },
   {
-    name: "Chiranga",
+    name: "Chiranga Karunaratne",
     role: "Head of Industry Relations",
     department: "Mechatronics Engineering",
     image: "/ExoCom/chiranga.jpeg",
@@ -89,7 +89,7 @@ export const committeeMembers: CommitteeMember[] = [
     email: "chirangakaru2004@gmail.com",
   },
   {
-    name: "Tatiana",
+    name: "Tatiana Armstrong",
     role: "Head of Programme Management",
     department: "Mechatronics Engineering",
     image: "/ExoCom/tatiana.jpeg",
@@ -97,7 +97,7 @@ export const committeeMembers: CommitteeMember[] = [
     email: "tatiana05.armstrong@gmail.com",
   },
   {
-    name: "Hirusha",
+    name: "Hirusha Perera",
     role: "Head of Membership Development",
     department: "Electrical and Electronic Engineering",
     image: "/ExoCom/hirusha.jpeg",
